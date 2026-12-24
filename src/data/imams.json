@@ -1,0 +1,154 @@
+[
+  {
+    "id": "im1",
+    "name": "Муфтий Камиль хазрат Самигуллин",
+    "role": "Муфтий Республики Татарстан, председатель ДУМ РТ",
+    "city": "kazan",
+    "mosqueId": "k12",
+    "mosqueName": "Галеевская мечеть",
+    "verified": false,
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/kamil_hazrat"
+      },
+      {
+        "kind": "site",
+        "label": "ДУМ РТ",
+        "url": "https://dumrt.ru/"
+      }
+    ]
+  },
+  {
+    "id": "im2",
+    "name": "Рустам хазрат Хайруллин",
+    "role": "Имам-хатыйб мечети «Гайля»",
+    "city": "kazan",
+    "mosqueId": "k61",
+    "mosqueName": "Мечеть «Гайля»",
+    "verified": false,
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/rustamhazrat"
+      },
+      {
+        "kind": "site",
+        "label": "Сайт мечети",
+        "url": "https://gailya.ru/"
+      }
+    ]
+  },
+  {
+    "id": "im3",
+    "name": "Илдар хазрат Баязитов",
+    "role": "Имам-хатыйб мечети «Ярдэм»",
+    "city": "kazan",
+    "mosqueId": "k53",
+    "mosqueName": "Мечеть «Ярдэм»",
+    "verified": false,
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/ildar_bayazit"
+      },
+      {
+        "kind": "site",
+        "label": "Сайт мечети",
+        "url": "https://www.yardem.ru/"
+      }
+    ]
+  },
+  {
+    "id": "im4",
+    "name": "Муфтий Ильдар хазрат Аляутдинов",
+    "role": "Муфтий Москвы, главный имам Московской соборной мечети",
+    "city": "moscow",
+    "mosqueId": "m1",
+    "mosqueName": "Московская соборная мечеть",
+    "verified": false,
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/alyautdinovildar"
+      },
+      {
+        "kind": "site",
+        "label": "Сайт мечети",
+        "url": "https://www.mihrab.ru/"
+      }
+    ]
+  },
+  {
+    "id": "im5",
+    "name": "Шамиль хазрат Аляутдинов",
+    "role": "Имам-хатыб Мемориальной мечети на Поклонной горе",
+    "city": "moscow",
+    "mosqueId": "m3",
+    "mosqueName": "Мемориальная мечеть на Поклонной горе",
+    "verified": false,
+    "links": [
+      {
+        "kind": "site",
+        "label": "umma.ru",
+        "url": "https://umma.ru/"
+      },
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/umma_ru"
+      }
+    ]
+  },
+  {
+    "id": "im6",
+    "name": "Муфтий Айнур хазрат Биргалин",
+    "role": "Муфтий Республики Башкортостан, председатель ДУМ РБ",
+    "city": "ufa",
+    "mosqueId": "u2",
+    "mosqueName": "Первая соборная мечеть Уфы",
+    "verified": false,
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/birgalin"
+      },
+      {
+        "kind": "telegram",
+        "label": "ДУМ РБ",
+        "url": "https://t.me/dum_rb"
+      }
+    ]
+  },
+  {
+    "id": "im7",
+    "name": "Муфтий Ахмад хазрат Гарифуллин",
+    "role": "Муфтий Дальнего Востока, председатель ДУМ ДВ (ЦДУМ России)",
+    "city": "khabarovsk",
+    "mosqueId": "kh1",
+    "mosqueName": "Хабаровская соборная мечеть (Первая Дальневосточная соборная мечеть)",
+    "verified": false,
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт ДУМ ДВ",
+        "url": "https://dumdv.ru/"
+      },
+      {
+        "kind": "site",
+        "label": "Дом в Раю",
+        "url": "https://domvrayu.ru/"
+      },
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/domvrayu_mechet"
+      }
+    ]
+  }
+]

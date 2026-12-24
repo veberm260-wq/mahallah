@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "k1",
+    "name": "Мечеть «Нур-эль Ислам»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k2",
+    "name": "Мечеть «Салихзян»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k3",
+    "name": "Мечеть «Тауфик»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k4",
+    "name": "Мечеть «Кыйбла»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k5",
+    "name": "Мечеть «Фатиха»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k6",
+    "name": "Мечеть «Рахматулла»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k7",
+    "name": "Мечеть «Омет»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k8",
+    "name": "Мечеть «Болгар»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k9",
+    "name": "Мечеть «Казан Нуры»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k10",
+    "name": "Бурнаевская мечеть",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k11",
+    "name": "Султановская мечеть",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k12",
+    "name": "Галеевская мечеть",
+    "city": "kazan",
+    "verified": false,
+    "address": "г. Казань, ул. Габдуллы Тукая, 40",
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/galeevskaya_mechet"
+      }
+    ]
+  },
+  {
+    "id": "k13",
+    "name": "Мечеть посёлка Аметьево",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k14",
+    "name": "Мечеть «Хэтер» («Память»)",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k15",
+    "name": "Мечеть «Аль-Марджани»",
+    "city": "kazan",
+    "verified": true,
+    "address": "г. Казань, ул. Каюма Насыри, 17",
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/mechet_mardzhani"
+      }
+    ]
+  },
+  {
+    "id": "k16",
+    "name": "Апанаевская мечеть",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k17",
+    "name": "Мечеть «Иске-Таш»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k18",
+    "name": "Мечеть «Розовая»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k19",
+    "name": "Мечеть «Сенная» («Нурулла»)",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k20",
+    "name": "Мечеть «Зангар»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k21",
+    "name": "Мечеть «Туган авылым»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k22",
+    "name": "Азимовская мечеть",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k23",
+    "name": "Мечеть «Ирек»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k24",
+    "name": "Закабанная мечеть",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k25",
+    "name": "Мечеть «Рустам»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k26",
+    "name": "Мечеть «Кул Шариф»",
+    "city": "kazan",
+    "verified": true,
+    "address": "г. Казань, Кремль",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт",
+        "url": "https://kazan-kremlin.ru/architectural-objects/mechet-kul-sharif/"
+      },
+      {
+        "kind": "site",
+        "label": "ДУМ РТ",
+        "url": "https://dumrt.ru/"
+      }
+    ]
+  },
+  {
+    "id": "k27",
+    "name": "Мечеть «Шамиль»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k28",
+    "name": "Мечеть «Энилэр»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k29",
+    "name": "Мечеть «Ал Тан» им. Габдрахима Утыз-Имяни",
+    "city": "kazan",
+    "verified": false,
+    "address": "г. Казань, ул. Дубравная, 2В",
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/gabdrahim_utiz_imani_mechetkzn"
+      }
+    ]
+  },
+  {
+    "id": "k30",
+    "name": "Мечеть посёлка Отары",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k31",
+    "name": "Ново-Слободская мечеть",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k32",
+    "name": "Мечеть «Аль-Иман»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k33",
+    "name": "Мечеть «Тынычлык»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k34",
+    "name": "Мечеть «Хадича»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k35",
+    "name": "Мечеть «Камиль»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k36",
+    "name": "Мечеть «Гадел»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k37",
+    "name": "Мечеть «Авицена»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k38",
+    "name": "Мечеть «Атиляр»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k39",
+    "name": "Мечеть «Ризван»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k40",
+    "name": "Мечеть «Хузайфату Ибнул Ямани»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k41",
+    "name": "Мечеть посёлка Петровский",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k42",
+    "name": "Мечеть «Жемчужина веры Фатима»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k43",
+    "name": "Мечеть «Жомга»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k44",
+    "name": "Мечеть «Бишбалта»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k45",
+    "name": "Мечеть «Азатдин Ирек»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k46",
+    "name": "Мечеть «Рафик»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k47",
+    "name": "Мечеть «Рамис»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k48",
+    "name": "Мечеть «Рамазан»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k49",
+    "name": "Мечеть им. Ахмадзаки",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k50",
+    "name": "Мечеть «Маулид»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k51",
+    "name": "Мечеть «Раджаб»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k52",
+    "name": "Мечеть «Миргазиян»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k53",
+    "name": "Мечеть «Ярдэм»",
+    "city": "kazan",
+    "verified": true,
+    "address": "г. Казань, ул. Серова, 4а",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт",
+        "url": "https://www.yardem.ru/"
+      },
+      {
+        "kind": "vk",
+        "label": "VK",
+        "url": "https://vk.com/kazan_yardem_mechet"
+      }
+    ]
+  },
+  {
+    "id": "k54",
+    "name": "Мечеть «Сулейман»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k55",
+    "name": "Мечеть «Ай-Нуры»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k56",
+    "name": "Мечеть «Каусар»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k57",
+    "name": "Мечеть «Бухарская»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k58",
+    "name": "Мечеть «Тан»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k59",
+    "name": "Мечеть «Ислам»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k60",
+    "name": "Мечеть «Иман Нуры»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k61",
+    "name": "Мечеть «Гайля»",
+    "city": "kazan",
+    "verified": true,
+    "address": "г. Казань, ул. Джаудата Файзи, 2",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт",
+        "url": "https://gailya.ru/"
+      },
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/gailya"
+      }
+    ]
+  },
+  {
+    "id": "k62",
+    "name": "Мечеть «Фархад»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k63",
+    "name": "Мечеть «Билял»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k64",
+    "name": "Мечеть «Мадина»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k65",
+    "name": "Мечеть «Ибрагим»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k66",
+    "name": "Мечеть «Салях»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k67",
+    "name": "Мечеть «Амина»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k68",
+    "name": "Мечеть «Ислам Нуры»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k69",
+    "name": "Мечеть «Ахтам»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k70",
+    "name": "Мечеть «Муслима»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k71",
+    "name": "Мечеть «Ярулла»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k72",
+    "name": "Мечеть «Биста Нуры Габделгаллям»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k73",
+    "name": "Мечеть «Рауза»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k74",
+    "name": "Мечеть «Зайнулла»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k75",
+    "name": "Мечеть «Валидайн»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k76",
+    "name": "Мечеть «Шэриф»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k77",
+    "name": "Мечеть «Дин Ислам»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k78",
+    "name": "Мечеть «Шарафутдин»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k79",
+    "name": "Мечеть «Куддус»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "k80",
+    "name": "Мечеть «Ометлеляр»",
+    "city": "kazan",
+    "verified": false
+  },
+  {
+    "id": "m1",
+    "name": "Московская соборная мечеть",
+    "city": "moscow",
+    "verified": true,
+    "address": "г. Москва, Выползов пер., 7",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт",
+        "url": "https://www.mihrab.ru/"
+      }
+    ]
+  },
+  {
+    "id": "m2",
+    "name": "Историческая мечеть Москвы",
+    "city": "moscow",
+    "verified": false
+  },
+  {
+    "id": "m3",
+    "name": "Мемориальная мечеть на Поклонной горе",
+    "city": "moscow",
+    "verified": false,
+    "address": "г. Москва, ул. Минская, 2Б",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт",
+        "url": "https://umma.ru/"
+      },
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/umma_ru"
+      }
+    ]
+  },
+  {
+    "id": "m4",
+    "name": "Мечеть «Ярдям» в Отрадном",
+    "city": "moscow",
+    "verified": false
+  },
+  {
+    "id": "m5",
+    "name": "Мечеть «Инам» в Отрадном",
+    "city": "moscow",
+    "verified": false
+  },
+  {
+    "id": "u1",
+    "name": "Соборная мечеть «Ляля-Тюльпан»",
+    "city": "ufa",
+    "verified": true,
+    "address": "г. Уфа, ул. Комарова, 5",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт ЦДУМ",
+        "url": "https://cdum.ru/"
+      }
+    ]
+  },
+  {
+    "id": "u2",
+    "name": "Первая соборная мечеть Уфы",
+    "city": "ufa",
+    "verified": false,
+    "address": "г. Уфа, ул. Тукаева, 52",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт ЦДУМ",
+        "url": "https://cdum.ru/"
+      },
+      {
+        "kind": "telegram",
+        "label": "ДУМ РБ",
+        "url": "https://t.me/dum_rb"
+      }
+    ]
+  },
+  {
+    "id": "u3",
+    "name": "Мечеть «Хакимия»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u4",
+    "name": "Мечеть «Ихлас»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u5",
+    "name": "Мечеть «Гуфран»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u6",
+    "name": "Мечеть «Иман»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u7",
+    "name": "Мечеть «Фатиха»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u8",
+    "name": "Мечеть «Сулейман»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u9",
+    "name": "Мечеть «Шукр»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u10",
+    "name": "Мечеть «Ясин»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u11",
+    "name": "Мечеть «Рамадан»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u12",
+    "name": "Мечеть «Булгар»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u13",
+    "name": "Мечеть «Калима»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u14",
+    "name": "Мечеть «Ризван»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u15",
+    "name": "Мечеть «Мухаррам»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u16",
+    "name": "Мечеть им. Утяшевых",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u17",
+    "name": "Мечеть «Мунира»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u18",
+    "name": "Мечеть «Фатхислам»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u19",
+    "name": "Мечеть «Ихсан»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u20",
+    "name": "Мечеть «Галия»",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "u21",
+    "name": "Демская районная мечеть",
+    "city": "ufa",
+    "verified": false
+  },
+  {
+    "id": "s1",
+    "name": "Санкт-Петербургская соборная мечеть",
+    "city": "spb",
+    "verified": false,
+    "address": "г. Санкт-Петербург, Кронверкский пр., 7",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Сайт ДУМ СПб",
+        "url": "https://dum-spb.ru/"
+      },
+      {
+        "kind": "vk",
+        "label": "VK",
+        "url": "https://vk.com/dumspb"
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "name": "Коломяжская квартальная мечеть (ул. Парашютная / Репищева)",
+    "city": "spb",
+    "verified": false
+  },
+  {
+    "id": "g1",
+    "name": "Мечеть «Сердце Чечни» им. Ахмата-Хаджи Кадырова",
+    "city": "grozny",
+    "verified": true,
+    "address": "г. Грозный, пр. В. В. Путина, 3",
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "ДУМ ЧР",
+        "url": "https://t.me/dumchr"
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "name": "Мечеть им. Шейха Дени Арсанова",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g3",
+    "name": "Мечеть им. Пророка Исы",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g4",
+    "name": "Мечеть им. Пророка Ибрагима",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g5",
+    "name": "Мечеть им. Умара ибн аль-Хаттаба",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g6",
+    "name": "Мечеть имени Шейха Мансура",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g7",
+    "name": "Мечеть им. И. Б. Джабраилова",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g8",
+    "name": "Мечеть им. Юсупа Вахаевича Сакказова",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g9",
+    "name": "Мечеть им. сподвижника Саада ибн Аби Ваккаса",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g10",
+    "name": "Мечеть им. Шейха Изнаура Несерхоева",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "g11",
+    "name": "Мечеть им. Юсупа-Хаджи Мехкетинского",
+    "city": "grozny",
+    "verified": false
+  },
+  {
+    "id": "d1",
+    "name": "Центральная Джума-мечеть Махачкалы",
+    "city": "makhachkala",
+    "verified": true,
+    "address": "г. Махачкала, пр. Имама Шамиля",
+    "links": [
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/masdjid_ru"
+      },
+      {
+        "kind": "telegram",
+        "label": "Муфтият РД",
+        "url": "https://t.me/muftiyat_rd"
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "name": "Мечеть им. Пророка Мухаммада",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d3",
+    "name": "Мечеть им. сподвижников Пророка: Абу Бакра, Умара, Усмана и Али",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d4",
+    "name": "Мечеть им. Арсанали-кади",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d5",
+    "name": "Мечеть им. Идриса-Хаджи",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d6",
+    "name": "Мечеть им. шейха Мухаммадмухтара Бабатова",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d7",
+    "name": "Мечеть им. Умара ибн аль-Хаттаба",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d8",
+    "name": "Мечеть им. Мухаммада Арифа-афанди",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d9",
+    "name": "Мечеть им. ишана-шейха Зайнуллы Расулева",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d10",
+    "name": "Мечеть «Тангъим»",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d11",
+    "name": "Мечеть им. Али-Хаджи Акушинского",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d12",
+    "name": "Мечеть им. Мухаммада Хидирова",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d13",
+    "name": "Мечеть им. Саида-афанди",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d14",
+    "name": "Мечеть «Сафар»",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d15",
+    "name": "Мечеть им. Абу Бакра ас-Сиддика",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d16",
+    "name": "Мечеть им. Имама Шамиля",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d17",
+    "name": "Мечеть им. шейха Мустафы Убекинского",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d18",
+    "name": "Джума-мечеть на ул. Полевой",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d19",
+    "name": "Мечеть им. Имама аш-Шафии",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d20",
+    "name": "Мечеть им. Мухаммад Амина",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d21",
+    "name": "Мечеть им. Фатимы аз-Захры",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d22",
+    "name": "Мечеть им. шейха Сайфуллы-кади Башларова",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d23",
+    "name": "Мечеть им. шейха Мухаммада Ахалчинского",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d24",
+    "name": "Мечеть им. Имама ан-Навави",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d25",
+    "name": "Мечеть им. шейха Али-Хаджи-афанди Кулецминского",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d26",
+    "name": "Мечеть им. шейха Хумайда-афанди из Андыха",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d27",
+    "name": "Джума-мечеть Альбурикента",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d28",
+    "name": "Мечеть им. Абу Зарра аль-Гифари",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d29",
+    "name": "Мечеть «Ихляс»",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "d30",
+    "name": "Мечеть им. шейха Саида-афанди Чиркейского",
+    "city": "makhachkala",
+    "verified": false
+  },
+  {
+    "id": "kh1",
+    "name": "Хабаровская соборная мечеть (Первая Дальневосточная соборная мечеть)",
+    "city": "khabarovsk",
+    "verified": false,
+    "underConstruction": true,
+    "address": "г. Хабаровск, ул. Выборгская, 4",
+    "note": "Строительство Первой Дальневосточной соборной мечети на 1 500 мест (6 этапов, проект «Дом в Раю», ДУМ Дальнего Востока в составе ЦДУМ России).",
+    "links": [
+      {
+        "kind": "site",
+        "label": "Дом в Раю",
+        "url": "https://domvrayu.ru/"
+      },
+      {
+        "kind": "site",
+        "label": "Сайт ДУМ ДВ",
+        "url": "https://dumdv.ru/"
+      },
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "url": "https://t.me/domvrayu_mechet"
+      }
+    ]
+  }
+]
